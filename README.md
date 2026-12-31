@@ -26,8 +26,6 @@ Look in Create a Sim and play for a bit first. If something flashes blue, search
 
 ## How to use it
 
-Windows 10 or 11, 64 bit.
-
 1. Close the game.
 2. Unzip the release and run `GrimSeamstress.exe`. It opens in its own window (Edge or Chrome in app mode) and finds the game by itself. If it does not, choose the folder in Folders.
 3. Pick something from the list, choose how to mend it and press **Sew it in**.
